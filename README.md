@@ -1,46 +1,73 @@
 # Rajesh Kumar Malviya
 
-**Senior Data Engineer** focused on AWS, streaming and big data platforms, and MLOps. Based in Mumbai, India.
+**Senior Data Engineer** focused on AWS, big data platforms, streaming and MLOps. Based in Mumbai, India.
 
-I build data platforms that stay fast and reliable at scale: real-time Kafka pipelines for industrial IoT, billing pipelines over billions of records, and GenAI products that let business teams ask questions of their own data.
+I build the data systems that businesses depend on to bill customers correctly and make decisions quickly, and I make them fast, governed and affordable to run.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-rajesh--kumar--malviya-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/rajesh-kumar-malviya)
 [![Kaggle](https://img.shields.io/badge/Kaggle-malvirex-20BEFF?style=flat&logo=kaggle&logoColor=white)](https://kaggle.com/malvirex)
 [![Email](https://img.shields.io/badge/Email-01rajeshnmalviya%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:01rajeshnmalviya@gmail.com)
 
-## About
+## Selected work
 
-- Senior Data Engineer at 4PointX IAoT (group company of Everlytics Data Science), working on enterprise data platforms.
-- AWS Certified Data Engineer (Associate).
-- MS in Machine Learning and Artificial Intelligence, Liverpool John Moores University. PG Diploma in ML and AI, IIIT Bangalore. B.E. in Computer Engineering, Savitribai Phule Pune University.
-- Lead a team of 5+ engineers and analysts, and act as the technical point of contact for enterprise clients.
+### Conversational analytics
 
-## What I work on
+*Turning a business question into a trusted, governed answer in seconds, with no SQL and no ticket to the data team.*
 
-**Batch and streaming pipelines**
-Kafka and Kafka Streams ingestion sustaining 1K to 10K messages per second for industrial condition monitoring, orchestrated with Airflow.
+| | |
+|---|---|
+| **Problem** | Every new report waited on an analyst. Managers and ops leads were blocked on data they were entitled to see. |
+| **Hard part** | A language model will confidently pick the wrong table, the wrong join or the wrong definition of a business term. In analytics, a wrong answer that looks right is worse than no answer. |
+| **Approach** | Ground the model in the company's own metadata (catalog, lineage, business context through OpenMetadata) instead of letting it guess, then generate SQL, run it on the data lake and return the result as an auto-built chart. |
+| **Built to run as a product** | Authentication, role-based access control, MCP tool integrations and agents, with a stateless design that scales horizontally behind a cloud load balancer. |
+| **Used by** | Managers, team leads and operations leads. |
 
-**Large-scale billing analytics**
-A telecom billing pipeline that computes per-SIM data usage over roughly 1.5 billion records per run, across 500+ business-rule combinations, finishing a full run in about 6 hours on a shared 6-node Apache Doris cluster.
+<details>
+<summary><b>Design decisions I made, and why</b></summary>
 
-**Cloud data lakes on AWS**
-ETL and ELT on Glue, S3, Redshift, Athena and Lambda, with designs validated through POCs before production. Query and job tuning that cut average query time by about 40% and CPU use by about 30%.
+- **Metadata over prompt-stuffing.** Business meaning lives in the catalog, so answers stay consistent when tables change and the model is not re-taught the schema on every request.
+- **Access control in the platform, not in the prompt.** Users only see data their role allows, whatever they ask.
+- **Stateless services.** Any instance can serve any request, so capacity grows by adding instances and not by redesigning.
+- **One question per conversation turn.** Keeps context focused and the generated SQL easier to verify.
 
-**GenAI for analytics**
-A GenBI insight engine that turns natural language into SQL and auto-generated charts, grounded in an OpenMetadata context layer over the data lake so non-technical teams can self-serve insights.
+</details>
 
-**MLOps**
-Forecasting and segmentation models taken to production with MLflow, Docker and CI/CD.
+**Skills demonstrated:** applied GenAI on governed enterprise data, data governance, platform design, product thinking.
 
-## Featured projects
+`text-to-SQL` `LLM agents` `MCP` `OpenMetadata` `AWS data lake` `RBAC`
 
-| Project | What it is | Stack |
-|---|---|---|
-| **GenBI Insight Engine** | Natural-language-to-SQL analytics with automatic charting, governed by catalog and lineage metadata | Python, text-to-SQL, OpenMetadata, AWS |
-| **Telecom Billing Pipeline** | Per-SIM usage computation over about 1.5B records per run with 500+ business rules | SQL, Apache Doris, Python |
-| **Real-time Condition Monitoring** | Event-driven ingestion from edge devices with alerting APIs and OpenSearch dashboards | Kafka, Kafka Streams, Airflow, Flask, OpenSearch, Raspberry Pi |
-| **[Bherva](https://bherva.com)** | Independent AI platform: WhatsApp lead-qualification agent, context-aware chat agents with custom knowledge bases, and low-latency voice agents | LLMs, RAG, voice, S3-style object storage |
-| **Ayurveda Domain LLM** | MS dissertation: Gemma fine-tuned with LoRA on Ayurveda corpora, grounded in a Neo4j knowledge graph (GraphRAG) | PyTorch, Hugging Face, LoRA, Neo4j |
+---
+
+### Billion-record usage metering for enterprise telecom
+
+*Computing exactly how much data every SIM used, accurately enough to bill large enterprises from it.*
+
+| | |
+|---|---|
+| **Problem** | Enterprise customers are billed and reported on per-SIM data usage. It has to be correct, and it has to land inside a fixed processing window. |
+| **Hard part** | Roughly 1.5 billion records per run, with 500+ business-rule combinations applied to them. Volume and rule complexity multiply each other, and billing leaves no room for approximate answers. |
+| **Constraint** | The run shares a 6-node Apache Doris cluster with other workloads, so brute force was not an option. |
+| **Result** | A full run completes in about 6 hours. Reports are used by large enterprise customers against SLA-driven turnaround targets. |
+| **My role** | Engineered the pipeline, and led the team of 5+ around it, including requirement sessions with customer senior leads and status updates to VP-level stakeholders. |
+
+**Skills demonstrated:** large-scale data processing, performance engineering under shared-resource limits, correctness-critical systems, delivery under SLA.
+
+`SQL` `Apache Doris` `Python` `Airflow` `AWS`
+
+---
+
+## How I work
+
+- **Performance is a feature.** Query and job tuning across my pipelines cut average query time by about 40% and CPU use by about 30%.
+- **Prove it before building it.** I validate cloud designs through POCs on AWS before they reach production.
+- **Own the delivery.** I set technical direction and review standards, and I am the person the client talks to when it matters.
+- **Cover the whole path.** Ingestion, lake and warehouse design, governance, dashboards, ML deployment and GenAI products.
+
+## Also built
+
+- Real-time ingestion on Kafka, Kafka Streams and Airflow, sustaining 1K to 10K messages per second for industrial condition monitoring, with alerting APIs and OpenSearch dashboards.
+- ETL and ELT on AWS (Glue, S3, Redshift, Athena, Lambda) delivering analytics-ready data to dashboards and ML workflows.
+- Forecasting and segmentation models taken to production with MLflow, Docker and CI/CD.
 
 ## Tech stack
 
@@ -65,10 +92,13 @@ Forecasting and segmentation models taken to production with MLflow, Docker and 
 ![OpenSearch](https://img.shields.io/badge/OpenSearch-005EB8?style=flat&logo=opensearch&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
 
-## Certifications
+## Credentials
 
-- AWS Certified Data Engineer, Associate (Amazon Web Services)
-- Neural Networks and Deep Learning (DeepLearning.AI)
+- AWS Certified Data Engineer, Associate
+- MS in Machine Learning and AI, Liverpool John Moores University
+- PG Diploma in Machine Learning and AI, IIIT Bangalore
+- B.E. in Computer Engineering, Savitribai Phule Pune University
+- Neural Networks and Deep Learning, DeepLearning.AI
 
 ## Get in touch
 
