@@ -1,35 +1,75 @@
-[![MasterHead](https://camo.githubusercontent.com/ba9f3bd30647e352a3f5e1e45eb45c6ec7bad6155cd16aaedf4a426738da0ca5/68747470733a2f2f696e646f616e616c79746963612e636f6d2f7374617469632f696d616765732f62616e6e6572722e676966)](https://github.com/Malviya-Rajesh)
+# Rajesh Kumar Malviya
 
-<h1 align="center">Hi 👋, I'm Rajesh Malviya</h1>
-<h3 align="center">A Data Science enthusiastic from India</h3>
+**Senior Data Engineer** focused on AWS, streaming and big data platforms, and MLOps. Based in Mumbai, India.
 
-<img align="right" alt="Coding" width="400" src="https://i.pinimg.com/originals/e8/f4/53/e8f453469a3ec97ecd354df465d73913.gif">
+I build data platforms that stay fast and reliable at scale: real-time Kafka pipelines for industrial IoT, billing pipelines over billions of records, and GenAI products that let business teams ask questions of their own data.
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=malviya-rajesh&label=Profile%20views&color=0e75b6&style=flat" alt="malviya-rajesh" /> </p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-rajesh--kumar--malviya-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/rajesh-kumar-malviya)
+[![Kaggle](https://img.shields.io/badge/Kaggle-malvirex-20BEFF?style=flat&logo=kaggle&logoColor=white)](https://kaggle.com/malvirex)
+[![Email](https://img.shields.io/badge/Email-01rajeshnmalviya%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:01rajeshnmalviya@gmail.com)
 
-- 🌱 I’m currently learning **Machine Learning and Deep Learning**
+## About
 
-- 💬 Ask me about **Data Science and Python**
+- Senior Data Engineer at 4PointX IAoT (group company of Everlytics Data Science), working on enterprise data platforms.
+- AWS Certified Data Engineer (Associate).
+- MS in Machine Learning and Artificial Intelligence, Liverpool John Moores University. PG Diploma in ML and AI, IIIT Bangalore. B.E. in Computer Engineering, Savitribai Phule Pune University.
+- Lead a team of 5+ engineers and analysts, and act as the technical point of contact for enterprise clients.
 
-- 📫 How to reach me **01rajeshnmalviya@gmail.com**
+## What I work on
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/rajesh-kumar-malviya" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="rajesh-kumar-malviya" height="30" width="40" /></a>
-<a href="https://kaggle.com/malvirex" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="malvirex" height="30" width="40" /></a>
-<a href="https://instagram.com/01rajeshmalviya" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="01rajeshmalviya" height="30" width="40" /></a>
-</p>
+**Batch and streaming pipelines**
+Kafka and Kafka Streams ingestion sustaining 1K to 10K messages per second for industrial condition monitoring, orchestrated with Airflow.
 
-<h3 align="left">Programming Languages:</h3>
-<p align="left"> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a>  <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> </p>
+**Large-scale billing analytics**
+A telecom billing pipeline that computes per-SIM data usage over roughly 1.5 billion records per run, across 500+ business-rule combinations, finishing a full run in about 6 hours on a shared 6-node Apache Doris cluster.
 
-<h3 align="left">Tools:</h3>
-<p align="left"> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://www.elastic.co" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/elastic/elastic-icon.svg" alt="elasticsearch" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a><a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/>  </p>
+**Cloud data lakes on AWS**
+ETL and ELT on Glue, S3, Redshift, Athena and Lambda, with designs validated through POCs before production. Query and job tuning that cut average query time by about 40% and CPU use by about 30%.
 
-<h3 align="left">Others:</h3>
-<p align="left">  <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://unity.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/unity3d/unity3d-icon.svg" alt="unity" width="40" height="40"/> </a> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://www.blender.org/" target="_blank" rel="noreferrer"> <img src="https://download.blender.org/branding/community/blender_community_badge_white.svg" alt="blender" width="40" height="40"/> </a> </p>
+**GenAI for analytics**
+A GenBI insight engine that turns natural language into SQL and auto-generated charts, grounded in an OpenMetadata context layer over the data lake so non-technical teams can self-serve insights.
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=malviya-rajesh&show_icons=true&locale=en&layout=compact" alt="malviya-rajesh" /></p>
+**MLOps**
+Forecasting and segmentation models taken to production with MLflow, Docker and CI/CD.
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=malviya-rajesh&show_icons=true&locale=en" alt="malviya-rajesh" /></p>
+## Featured projects
 
+| Project | What it is | Stack |
+|---|---|---|
+| **GenBI Insight Engine** | Natural-language-to-SQL analytics with automatic charting, governed by catalog and lineage metadata | Python, text-to-SQL, OpenMetadata, AWS |
+| **Telecom Billing Pipeline** | Per-SIM usage computation over about 1.5B records per run with 500+ business rules | SQL, Apache Doris, Python |
+| **Real-time Condition Monitoring** | Event-driven ingestion from edge devices with alerting APIs and OpenSearch dashboards | Kafka, Kafka Streams, Airflow, Flask, OpenSearch, Raspberry Pi |
+| **[Bherva](https://bherva.com)** | Independent AI platform: WhatsApp lead-qualification agent, context-aware chat agents with custom knowledge bases, and low-latency voice agents | LLMs, RAG, voice, S3-style object storage |
+| **Ayurveda Domain LLM** | MS dissertation: Gemma fine-tuned with LoRA on Ayurveda corpora, grounded in a Neo4j knowledge graph (GraphRAG) | PyTorch, Hugging Face, LoRA, Neo4j |
+
+## Tech stack
+
+| Area | Tools |
+|---|---|
+| Languages | Python, SQL, PySpark |
+| Streaming and orchestration | Kafka, Kafka Streams, Airflow |
+| Cloud and warehousing | AWS (S3, Glue, Redshift, Athena, Lambda, CloudWatch), Apache Doris, OpenSearch |
+| Architecture | ETL/ELT, data lakes, batch and real-time pipelines, data modelling, query optimisation |
+| MLOps and DevOps | MLflow, Docker, CI/CD, Git, Linux |
+| Governance | OpenMetadata (catalog and lineage) |
+| AI and ML | scikit-learn, PyTorch, Hugging Face, RAG, text-to-SQL |
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Apache Spark](https://img.shields.io/badge/Spark-E25A1C?style=flat&logo=apachespark&logoColor=white)
+![Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat&logo=apachekafka&logoColor=white)
+![Airflow](https://img.shields.io/badge/Airflow-017CEE?style=flat&logo=apacheairflow&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonwebservices&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat&logo=mlflow&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
+![OpenSearch](https://img.shields.io/badge/OpenSearch-005EB8?style=flat&logo=opensearch&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
+
+## Certifications
+
+- AWS Certified Data Engineer, Associate (Amazon Web Services)
+- Neural Networks and Deep Learning (DeepLearning.AI)
+
+## Get in touch
+
+I am open to Senior Data Engineer and data platform roles in Mumbai. The best way to reach me is by [email](mailto:01rajeshnmalviya@gmail.com) or on [LinkedIn](https://linkedin.com/in/rajesh-kumar-malviya).
